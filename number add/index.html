@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel=" stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gorilla click</title>
+  </head>
+  <body>
+    <section id="uppersection">
+      <div class="container">
+        <p>
+          MOUSE SPEED TESTER TO KNOW THE CPS <br />
+          OF YOUR CLICKS SO GO AHEAD,CLICK  <br />
+          
+        </p>
+        <h1 id="numbers">0</h1>
+        <div>
+          <button id = "clicker"
+            onclick="
+              addNum();
+              measure();
+              countdown()
+            "
+          >
+            CLICK
+          </button>
+          <button
+            onclick="
+              submit();
+            "
+          >
+            RESET
+          </button>
+       </div>
+        <p id="results"></p>
+          <P>SO FAR THE HIGHEST SCORE IS 0.5 CPS. BEAT IT IF YOU CAN</P>
+      </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <footer>
+        <hr />
+        <p>made with care and &hearts; by Mucyo Frank</p>
+        <p>STILL IN DEV MODE CHECK FOR NEW UPDATES LATER</p>
+        <p>&copy;MUCYO FRANK 2026 NO AI</p>
+      </footer>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>

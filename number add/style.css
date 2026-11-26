@@ -1,0 +1,40 @@
+#uppersection{
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  margin: 10px;
+  background-color: rgb(245, 184, 105);
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  min-height: 100vh;       
+  margin: 0; 
+}
+body{
+     background-color: rgb(245, 184, 105);
+}
+footer{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-height: 100vh;
+    border-radius: 10px;
+    background-color: rgba(250, 250, 248, 0.945);
+    margin: 20px;
+    padding: 30px;
+}
+button{
+    color: white;
+    background-color: rgb(206, 126, 7);
+    border: 0px;
+    border-radius: 3px;
+    height: 30px;
+    width: 60px;
+}
+button:active{
+    background-color:rgb(240, 159, 39) ;
+}
