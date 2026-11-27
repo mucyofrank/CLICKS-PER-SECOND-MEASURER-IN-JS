@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link
+      href="https://fonts.googleapis.com/css?family=Noto+Serif+Devanagari:100,200,300,regular,500,600,700,800,900"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TASK MANAGER</title>
+  </head>
+  <body>
+    <div class="top-bar">
+      <nav>
+        <div class="inner-top-bar">
+          <h3>TASK MANAGER</h3>
+          <button class="btn-style">BUY ME COFEE.</button>
+        </div>
+      </nav>
+    </div>
+    <div class="all-tabs">
+      <div class="left-tab">
+        <div><h2>ADD YOUR TASK</h2></div>
+        <hr />
+        <div>
+          <input class = "task-enter"type="text" placeholder="Enter your task here..." />
+          <span onclick="append()">+</span>
+          <h1></h1>
+        </div>
+      </div>
+      <div class="right-tab">
+        <div>
+          <h2>YOUR TASKS</h2>
+        </div>
+        <hr />
+        <div id = "display-text">
+        </div>
+      </div>
+    </div>
+    <script>
+          function append() {
+    const input = document.querySelector(".task-enter");
+    const taskText = input.value.trim();
+    if (taskText === "") return;
+    const taskContainer = document.getElementById("display-text");
+    const paragraph = document.createElement("p");
+    paragraph.textContent = `${taskText.toUpperCase()} `;
+    taskContainer.appendChild(paragraph);
+    input.value = "";
+  }
+    </script>
+  </body>
+</html>

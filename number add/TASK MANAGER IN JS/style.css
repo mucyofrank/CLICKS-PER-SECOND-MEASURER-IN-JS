@@ -1,0 +1,67 @@
+.inner-top-bar{
+    background-color: rgb(255, 255, 255);
+    border: 0cap;
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+    padding: 16px 32px;
+    border-radius: 50px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 32px rgba(0, 0, 0, 0.15);
+    
+}
+body{
+      margin: 20px;
+      background: linear-gradient(45deg, #f9fcf9, #301b15f3);
+      min-height: 100vh;
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.left-tab{
+    background-color: rgb(115, 119, 118);
+    border: 1px solid rgb(158, 156, 156);
+    padding: 10px;
+    height: 300px;
+    width: 300px;
+    border-radius: 25px;
+    box-shadow: 0 5px 10px rgb(0, 0, 0);
+}
+.right-tab{
+    background-color: rgb(121, 126, 125);
+    border: 1px solid rgb(158, 145, 145);
+    padding: 10px;
+    height: 300px;
+    width: 300px;
+    border-radius: 25px;
+    box-shadow: 0 5px 10px rgb(0, 0, 0);
+}
+.all-tabs{
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+    gap:50px;
+}
+.btn-style{
+    border: 2px solid rgb(113, 136, 131);
+    border-radius: 10px;
+    height:35px;
+    background-color: antiquewhite;
+}
+span{
+font-size: 20px;
+
+}
+span:hover{
+    cursor:pointer;
+    color: rgb(90, 89, 89);
+}
+span:active{
+    color: rgb(218, 216, 216);
+}
+.task-enter{
+    height: 40px;
+    width: 200px;
+    border: 0px;
+    padding: 5px;
+    border-radius: 25px;
+}
